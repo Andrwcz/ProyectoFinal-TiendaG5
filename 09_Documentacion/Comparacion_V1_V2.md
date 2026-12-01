@@ -14,11 +14,11 @@
 | Índices | 4 adicionales | 6 adicionales | `sys.indexes` |
 | Versionado | Scripts sueltos | Repositorio Git con commits por área y tags `v1.0` / `v2.0` | `git log --oneline` |
 
-## Resultados de la optimización (llenar con sus mediciones)
+## Resultados de la optimización (medidos el 1 de diciembre de 2026, SQL Server 2025 Enterprise Developer)
 | Métrica | ANTES | DESPUÉS | Mejora |
 |---|---|---|---|
 | Operador principal en DetalleVentas | Clustered Index Scan | Index Seek | — |
-| Lecturas lógicas por consulta | ____ | ____ | ____ % |
-| Tiempo total de 1,000 consultas (ms) | ____ | ____ | ____ % |
+| Lecturas lógicas por consulta | 54 | 47 | 13.0 % |
+| Tiempo total de 1,000 consultas (ms) | 302 | 63 | 79.1 % |
 
 > Los valores se obtienen del resultado final de `03_DESPUES_Comparacion.sql` (también los muestra `02_Version2_Comparacion.sql`).
