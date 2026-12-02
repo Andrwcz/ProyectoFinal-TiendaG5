@@ -1,7 +1,7 @@
 # Proyecto Final — Administración y Gestión de Bases de Datos
 **Universidad Americana (UAM) · 2026-2 · SIS0211 · Grupo 5**
 **Dominio:** Tienda de abarrotes y artículos de consumo — base de datos `TiendaG5`
-**Motor:** SQL Server 2022 Developer Edition + SQL Server Management Studio (SSMS)
+**Motor:** SQL Server 2025 Enterprise Developer Edition (probado el 1 de diciembre de 2026) + SQL Server Management Studio (SSMS)
 
 La solución evoluciona de una base funcional (**Versión 1.0**) a una base administrada y optimizada (**Versión 2.0**): seguridad, respaldo, interoperabilidad, documentación, objetos programables, automatización, monitoreo y optimización basada en evidencia.
 
@@ -24,7 +24,7 @@ ProyectoFinal/
 ```
 
 ## Requisitos
-1. SQL Server 2022 **Developer** (Express no incluye SQL Server Agent). Ver `InstalacionSQLServer.md`.
+1. SQL Server 2022 o 2025 **Developer** (Express no incluye SQL Server Agent). Ver `InstalacionSQLServer.md`.
 2. SSMS 20 o superior.
 3. Servicio **SQL Server Agent** iniciado.
 4. Autenticación mixta (`02_Seguridad/00_HabilitarModoMixto.sql` + reiniciar el servicio).
