@@ -45,7 +45,7 @@ JOIN dbo.sysjobs j ON j.job_id = h.job_id
 WHERE j.name = N'TiendaG5 - Mantenimiento Nocturno'
 ORDER BY h.instance_id DESC;
 
--- Solo el paso que falló (la respuesta directa para la defensa)
+-- Solo el paso que falló
 SELECT TOP 1
        h.step_id, h.step_name,
        msdb.dbo.agent_datetime(h.run_date, h.run_time) AS FechaHora,

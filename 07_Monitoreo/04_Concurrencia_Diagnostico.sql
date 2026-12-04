@@ -57,7 +57,7 @@ EXEC sp_who2;
 GO
 
 /* =====================================================================
-   EXPLICACIÓN (decirla ANTES de liberar):
+   Causa del bloqueo:
    - Sesión A ejecutó un UPDATE dentro de BEGIN TRANSACTION y no hizo
      COMMIT. SQL Server mantiene un bloqueo EXCLUSIVO (X) sobre la
      fila (KEY) de P0001 hasta que la transacción termine.

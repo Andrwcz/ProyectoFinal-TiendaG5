@@ -18,6 +18,6 @@ BEGIN TRANSACTION;
 
     SELECT @@TRANCOUNT AS TransaccionesAbiertas;   -- 1 = sigue abierta
 
--- ⚠ NO ejecutar todavía. Primero ir a la Sesión B y luego al diagnóstico.
--- Para liberar el bloqueo (después de explicar la causa):
+-- Dejar la transacción abierta y ejecutar la Sesión B y luego el diagnóstico.
+-- Para liberar el bloqueo:
 -- COMMIT TRANSACTION;      -- o ROLLBACK TRANSACTION;

@@ -13,7 +13,7 @@ SELECT @@SPID AS MiSesion_B;   -- anotar este número
 
 UPDATE dbo.Productos
    SET PrecioVenta = PrecioVenta + 1
- WHERE Codigo = 'P0001';        -- ⏳ queda BLOQUEADA
+ WHERE Codigo = 'P0001';        -- queda bloqueada
 
 SELECT Codigo, Stock, PrecioVenta FROM dbo.Productos WHERE Codigo = 'P0001';
 -- Este SELECT solo aparece cuando la Sesión A hace COMMIT/ROLLBACK.

@@ -123,7 +123,7 @@ GO
 /* ---------- 4. Detener la sesión (se conserva el archivo) ---------- */
 ALTER EVENT SESSION XE_TiendaG5 ON SERVER STATE = STOP;
 GO
-/* INFORMACIÓN OBTENIDA (para explicar en la defensa):
+/* Resultados observados:
    - Qué sentencias se ejecutaron, quién (usuario/app) y cuándo.
    - Duración, CPU y lecturas lógicas de cada una -> la consulta sobre
      DetalleVentas filtrando por ProductoID es la más costosa (scan):

@@ -4,7 +4,7 @@
 #     powershell -ExecutionPolicy Bypass -File .\EjecutarTodo.ps1
 #     powershell -ExecutionPolicy Bypass -File .\EjecutarTodo.ps1 -Servidor "localhost\SQLEXPRESS"
 # No ejecuta los scripts interactivos (restauración, concurrencia, fallo
-# del Job, optimización), que se corren a mano en SSMS durante la defensa.
+# del Job, optimización), que se corren a mano en SSMS.
 # Antes de Database Mail edite los correos en 06_Automatizacion\01_DatabaseMail.sql
 # =====================================================================
 param(

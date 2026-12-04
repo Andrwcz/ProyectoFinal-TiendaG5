@@ -1,5 +1,5 @@
 ﻿/* =====================================================================
-   Objetos programables 04: Pruebas para la defensa
+   Objetos programables 04: Pruebas
    Ejecutar por secciones (seleccionar bloque + F5).
    ===================================================================== */
 USE TiendaG5;

@@ -1,6 +1,6 @@
-# Proyecto Final — Administración y Gestión de Bases de Datos
+# Proyecto Final: Administración y Gestión de Bases de Datos
 **Universidad Americana (UAM) · 2026-2 · SIS0211 · Grupo 5**
-**Dominio:** Tienda de abarrotes y artículos de consumo — base de datos `TiendaG5`
+**Dominio:** Tienda de abarrotes y artículos de consumo: base de datos `TiendaG5`
 **Motor:** SQL Server 2025 Enterprise Developer Edition (probado el 1 de diciembre de 2026) + SQL Server Management Studio (SSMS)
 
 La solución evoluciona de una base funcional (**Versión 1.0**) a una base administrada y optimizada (**Versión 2.0**): seguridad, respaldo, interoperabilidad, documentación, objetos programables, automatización, monitoreo y optimización basada en evidencia.
@@ -16,7 +16,7 @@ ProyectoFinal/
 ├── 06_Automatizacion/        Database Mail, alerta de stock, Job de 3 pasos, diagnóstico de fallo
 ├── 07_Monitoreo/             Línea base con DMVs, concurrencia/bloqueos (3 sesiones), Extended Events
 ├── 08_Optimizacion/          ANTES → INTERVENCIÓN → DESPUÉS
-├── 09_Documentacion/         Catálogo, diccionario, comparación v1.0 vs v2.0, guía de defensa
+├── 09_Documentacion/         Catálogo, diccionario, comparación v1.0 vs v2.0
 ├── InstalacionSQLServer.md   Cómo instalar SQL Server 2022 Developer + SSMS
 ├── EjecutarTodo.ps1          Ejecuta los scripts automáticos en orden con sqlcmd
 ├── README.md
@@ -75,5 +75,5 @@ Los pasos 2–9, 12, 14–15, 17–18 y 26 también se pueden correr de una vez 
 > Contraseñas solo para el ambiente académico. En producción se guardan fuera del repositorio.
 
 ## Versiones
-- **v1.0** (tag `v1.0`): base funcional — 10 tablas, 10 FK, 20 CHECK, 12 UNIQUE, 4 índices, 2,660 registros.
+- **v1.0** (tag `v1.0`): base funcional: 10 tablas, 10 FK, 20 CHECK, 12 UNIQUE, 4 índices, 2,660 registros.
 - **v2.0** (tag `v2.0`): base administrada y optimizada. Ver `09_Documentacion/Comparacion_V1_V2.md`.

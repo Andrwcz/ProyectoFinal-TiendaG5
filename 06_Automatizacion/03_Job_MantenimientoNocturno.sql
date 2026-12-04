@@ -107,7 +107,7 @@ EXEC dbo.sp_add_jobserver @job_name = @Job, @server_name = N'(local)';
 GO
 
 /* =====================================================================
-   EJECUCIÓN MANUAL (para la defensa)
+   EJECUCIÓN MANUAL
    ===================================================================== */
 EXEC msdb.dbo.sp_start_job @job_name = N'TiendaG5 - Mantenimiento Nocturno';
 GO

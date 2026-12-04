@@ -1,4 +1,4 @@
-# Estrategia básica de respaldo y recuperación — TiendaG5
+# Estrategia básica de respaldo y recuperación: TiendaG5
 
 ## Objetivos
 | Indicador | Meta | Justificación |

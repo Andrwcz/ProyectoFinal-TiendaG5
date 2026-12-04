@@ -1,4 +1,4 @@
-# Diccionario de datos — TiendaG5
+# Diccionario de datos: TiendaG5
 
 > Generado a partir del catálogo del sistema (`01_Documentacion_Catalogo.sql`). Dominio: tienda de abarrotes y artículos de consumo (Grupo 5).
 
@@ -123,7 +123,7 @@ Productos 1───* AuditoriaProductos   (lógica, la llena el trigger)
 | Cantidad | INT | NOT NULL | CHECK > 0 |
 | PrecioUnitario | DECIMAL(10,2) | NOT NULL | CHECK > 0 |
 | Descuento | DECIMAL(5,2) | NOT NULL | CHECK 0–50, DEFAULT 0 |
-| Subtotal | DECIMAL(12,2) | — | Columna calculada PERSISTED |
+| Subtotal | DECIMAL(12,2) |: | Columna calculada PERSISTED |
 
 ### Compras (80)
 | Columna | Tipo | Nulos | Restricciones |
